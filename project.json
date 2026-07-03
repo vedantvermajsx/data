@@ -1,5 +1,21 @@
 [
     {
+    "id": 8,
+    "name": "Gatherup-now",
+    "tools": [
+        "react",
+        "nodejs",
+        "express",
+        "mongodb",
+        "tailwindcss"
+    ],
+    "image": "https://res.cloudinary.com/dfxi4ihfs/image/upload/fl_lossy,q_40,c_fill/v1783096852/Screenshot_2026-07-03_220958_o7ynba.png",
+    "info": "A scalable real-time chat application with a microservice architecture: an Express + Socket.IO backend, a dedicated cache service for fast room/message lookups, and a queue service that decouples message persistence from the live request path. Supports private and group (room) chats, JWT authentication, admin-managed rooms with soft-delete and full cleanup once all members leave, unread tracking, media attachments, and offline message queuing with automatic resend on reconnect.",
+    "stars": 0,
+    "forward": "https://gatherup-now.onrender.com/",
+    "git": "https://github.com/vedantvermajsx/chatnow"
+},
+    {
         "id": 7,
         "name": "Task Manager",
         "tools": [
