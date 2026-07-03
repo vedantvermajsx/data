@@ -50,23 +50,6 @@
         "git": "https://github.com/vedantvermajsx/eira"
     },
     {
-        "id": 5,
-        "name": "Meta Donate",
-        "tools": [
-            "react",
-            "java",
-            "solidity",
-            "mysql",
-            "tailwindcss",
-            "npm"
-        ],
-        "image": "./images/metadonate.avif",
-        "info": "Meta Donate is a decentralized donation platform built with React for the frontend, Java for backend services, and Solidity for smart contracts. It uses MySQL for data storage and TailwindCSS for styling, with npm for package management.",
-        "stars": 7,
-        "forward": "https://metadonate.onrender.com",
-        "git": "https://github.com/vedantvermajsx/MetaDonate"
-    },
-    {
         "id": 4,
         "name": "animeXstream",
         "tools": [
