@@ -1,4 +1,19 @@
-[
+[{
+    "id": 9,
+    "name": "CloudBox - Cloud Storage",
+    "tools": [
+        "react",
+        "nodejs",
+        "mongodb",
+        "tailwindcss",
+        "express"
+    ],
+    "image": "https://res.cloudinary.com/dfxi4ihfs/image/upload/fl_lossy,q_40,c_fill/v1798303177/data/kxtkqjn0fmnfryldahru.webp",
+    "info": "A cloud storage platform with batched, parallel presigned uploads to S3-compatible storage, magic-byte file validation, storage quotas and file sharing. An in-process job queue with retries and exponential backoff handles image resizing and FFmpeg video conversion, while an in-memory cache cuts repeated database reads. Opt-in semantic search uses CLIP embeddings through separate indexing and query services, with a fallback to name search.",
+    "stars": 0,
+    "forward": "https://cloudbox.enzonic.dev",
+    "git": "https://github.com/vedantvermajsx/cloudbox"
+},
     {
     "id": 8,
     "name": "Gatherup-now",
@@ -10,7 +25,7 @@
         "express",
         "socket-io"
     ],
-    "image": "https://res.cloudinary.com/dfxi4ihfs/image/upload/fl_lossy,q_40,c_fill/v1783096852/Screenshot_2026-07-03_220958_o7ynba.png",
+    "image": "https://res.cloudinary.com/dfxi4ihfs/image/upload/fl_lossy,q_40,c_fill/v1783096852/Screenshot_2026-07-03_220958_o7ynba.webp",
     "info": "A scalable real-time chat application with a microservice architecture: an Express + Socket.IO backend, a dedicated cache service for fast room/message lookups, and a queue service that handle DB write operations. Supports private and group (room) chats, JWT authentication, unread tracking, media attachments, and offline message queuing.",
     "stars": 0,
     "forward": "https://gatherup-now.onrender.com/",
@@ -26,7 +41,7 @@
             "cloudinary",
             "tailwindcss"
         ],
-        "image": "https://res.cloudinary.com/druwykigf/image/upload/v1780421974/profile/slr3l3ictfmy5loiqfju.avif",
+        "image": "https://res.cloudinary.com/druwykigf/image/upload/v1780421974/profile/slr3l3ictfmy5loiqfju.webp",
         "info": "Task Manager is a modern full-stack productivity application that helps users organize and manage daily tasks efficiently. It features secure JWT authentication, task CRUD operations, profile management with Cloudinary image uploads, OTP-based password recovery, interactive analytics, calendar integration, and a responsive animated user interface built with React and TailwindCSS.",
         "stars": 1,
         "forward": "https://task-manager-taskly.onrender.com",
